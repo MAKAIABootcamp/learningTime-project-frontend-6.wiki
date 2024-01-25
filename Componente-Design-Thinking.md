@@ -1,10 +1,16 @@
-Identificación de necesidades:
+* ## Identificación de necesidades:
 La causa raíz del problema en la actualidad es que nos enfrentamos a       una creciente preocupación en torno al bienestar emocional, y la gestión del estrés en las instituciones educativas. Muchos estudiantes experimentan altos niveles de ansiedad, agotamiento y dificultades para manejar las presiones diarias y la carga académica. 
 
-En ese sentido, la falta de habilidades, conocimientos o un acompañamiento para afrontar los retos de la vida diaria como el estrés y la presión, la inteligencia emocional, la tolerancia a la frustración y cultivar la resiliencia se ha convertido en una problemática que afecta a lo largo de sus años académicos a los educandos. 
+* ## Identificación de clientes potenciales:
+ 
+En caso de nuestra aplicación Learning Time, nuestros clientes potenciales serían a los cuales le beneficiaría nuestra app para la vida, siendo así aplicamos para los siguientes:
+Los estudiantes, como principal público interesado, encontrarán en nuestra aplicación un amplio contenido especialmente diseñado para su beneficio. Desde aspectos cruciales como la salud mental, manejo del dinero, inteligencia emocional y orientación vocacional hasta otras áreas relevantes, ofrecemos una variedad de recursos destinados a su crecimiento integral. Nuestro enfoque se centra en brindar soluciones para aquellos que buscan superar obstáculos y mejorar su bienestar en su viaje educativo y personal.
 
-Si bien la tecnología a menudo contribuye a este problema al generar distracciones constantes y promover un estilo de vida acelerado, también ofrece oportunidades para abordar estos desafíos. A través de estrategias, cursos, podcasts, páginas web y otras herramientas, la tecnología puede ser parte de la solución.
+* ## Identificación del Product Market Fit.
 
-Por eso, hemos decidido desarrollar una plataforma que ofrezca cursos enfocados en la salud mental, la tolerancia al fracaso y el desarrollo de habilidades para la vida desde un enfoque humano. Esta plataforma busca abordar los desafíos actuales y proporcionar recursos prácticos y teóricos para mejorar la calidad de vida de los estudiantes.
+En el proceso de la identificación del Product Market Fit es importante tener en cuenta que no es un evento único, sino un proceso continuo de ajuste y refinamiento a medida que el mercado y las necesidades de los clientes evolucionan.
 
-Es así, como identificamos la necesidad imperante de fortalecer los procesos de salud mental, habilidades para la vida y otros cursos relevantes en el ámbito tecnológico en las instituciones educativas. Nuestro propósito es ofrecer un enfoque más integral y humano, acompañando y fortaleciendo los procesos educativos en sintonía con las demandas actuales del mundo
+
+
+
+
