@@ -1,4 +1,7 @@
 # Generalidades:
+
+***
+
 Esta aplicación web, esta construida con:
 1. [React Js](https://react.dev/)
 1. [React Router Dom](https://www.npmjs.com/package/react-router-dom)
@@ -13,7 +16,12 @@ Esta aplicación web, esta construida con:
 1. [Booststrap](https://bootstrap-stack.png)
 
 
+***
+
 # Características:
+
+***
+
 
  ## **Usuario Estudiante:** 
   
@@ -27,14 +35,14 @@ Una interfaz que permita que los usuarios exploren y busquen los cursos disponib
 Páginas individuales para cada curso con descripciones detalladas, objetivos de aprendizaje y requisitos.
 
 
+***
+
  ## **Usuario Administrador:**
 
- * **Registro de administrador:**
-Esto le permite al administrador crear/iniciar sesión para acceder a la aplicación y poder realizar cambios en la información. 
- * **Perfil de administrador:**
-Así mismo se podrá realizar actualización de los datos, eliminar y añadir cursos si lo desea y cierre de sesión. 
- * **Detalles de donaciones:**
-Páginas individuales para cada curso con descripciones detalladas, objetivos de aprendizaje y requisitos.
+ * **Registro/Perfil de administrador:**
+Esto le permite al administrador crear/iniciar sesión para acceder a la aplicación y poder realizar cambios en la información. Así mismo se podrá realizar actualización de los datos, eliminar y añadir cursos si lo desea y cierre de sesión. 
+ * **Donaciones:**
+Permite al administrador gestionar los diferentes tipos de donaciones que manejara nuestra app.
 
 
 
