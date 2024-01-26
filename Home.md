@@ -1,6 +1,6 @@
 # **BIENVENIDOS al proyecto LEARNING TIME**
 
-![LOGO](https://github.com/MAKAIABootcamp/learningTime-project-frontend-6/assets/139184928/29c7f5fb-9c5d-4387-986c-18534cf9b1a2)
+![nuevo logo](https://github.com/MAKAIABootcamp/learningTime-project-frontend-6/assets/139184928/5591a7e0-2cf7-46fd-885d-740b0077efaa)
 
 
 Learning Time fue creado en el año 2023 en la ciudad de Medellín por iniciativa de un grupo de líderes, la cual se materializó inicialmente como una organización de estudios. Dicho propósito busca satisfacer las necesidades evidenciadas en los estudiantes, así fue como se formuló un proyecto educativo, con el cuál nació LEARNING TIME.
