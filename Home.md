@@ -7,4 +7,9 @@ Learning Time fue creado en el año 2023 en la ciudad de Medellín por iniciativ
 
 Los estudiantes, como principal público, encontrarán en nuestra aplicación un amplio y diverso contenido. Nuestro enfoque se centra en brindar soluciones, para aquellos que buscan superar obstáculos y mejorar su bienestar en su viaje educativo y personal.
 
-Sin embargo, nos distinguimos por nuestro enfoque integral en la educación, ofreciendo una plataforma que no solo se centra en la salud mental, sino que también abarca áreas clave como las finanzas y otros aspectos fundamentales para el crecimiento holístico de los estudiantes y comunidad en general. Esta combinación de contenido diverso y especializado es lo que diferencia y enriquece nuestra plataforma.
+***
+
+
+ **¡Ven y disfruta de nuestra aplicación!**
+* Recuerda.
+ >Nada es un error, todo es un aprendizaje.
