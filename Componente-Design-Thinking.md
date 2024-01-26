@@ -10,9 +10,15 @@ Los estudiantes, como principal público interesado, encontrarán en nuestra apl
 
 ***
 
-* ## Identificación del Product Market Fit.
+* ## Identificación del Product Market Fit:
 
 En el proceso de identificación del PMF es importante tener en cuenta que no es un evento único, sino un proceso continuo de ajuste y refinamiento a medida que el mercado y las necesidades de los clientes evolucionan.
+
+***
+
+* ## Prototipo de alta fidelidad:
+
+[Figma](https://www.figma.com/proto/8zJJZ9UvDqvl8GemU5dt3u/Untitled?type=design&node-id=36-1034&t=o0cmNY1iSJETIPmP-0&scaling=scale-down&page-id=0%3A1&starting-point-node-id=6%3A2)
 
 
 
